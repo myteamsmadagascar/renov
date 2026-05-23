@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Maison Appart Mada - Extérieur</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+background:#edf2f5;
+color:#111827;
+overflow-x:hidden;
+
+}
+
+/* HEADER */
+
+header{
+
+background:
+linear-gradient(135deg,#052e2b,#065f46,#0f766e);
+
+padding:30px 18px 40px;
+
+color:white;
+
+}
+
+.top{
+
+display:flex;
+align-items:center;
+gap:15px;
+
+}
+
+.logo{
+
+width:88px;
+height:88px;
+
+background:white;
+
+padding:8px;
+
+border-radius:24px;
+
+object-fit:contain;
+
+}
+
+.title{
+
+font-size:44px;
+font-weight:800;
+line-height:1.05;
+
+}
+
+.subtitle{
+
+margin-top:10px;
+
+font-size:18px;
+line-height:1.7;
+
+opacity:.95;
+
+}
+
+.top-btn{
+
+display:flex;
+justify-content:center;
+
+margin-top:35px;
+
+}
+
+.top-btn a{
+
+background:#22c55e;
+color:white;
+
+text-decoration:none;
+
+padding:16px 28px;
+
+border-radius:50px;
+
+font-size:18px;
+font-weight:700;
+
+box-shadow:0 10px 25px rgba(0,0,0,.18);
+
+}
+
+/* SLIDER */
+
+.slider-section{
+
+padding:18px;
+
+}
+
+.slider{
+
+width:100%;
+
+overflow:hidden;
+
+border-radius:30px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+
+}
+
+.slides{
+
+display:flex;
+
+width:1000%;
+
+animation:slide 45s infinite;
+
+}
+
+.slides img{
+
+width:100%;
+height:280px;
+
+object-fit:cover;
+
+flex-shrink:0;
+
+display:block;
+
+}
+
+@keyframes slide{
+
+0%{transform:translateX(0);}
+8%{transform:translateX(0);}
+
+10%{transform:translateX(-100%);}
+18%{transform:translateX(-100%);}
+
+20%{transform:translateX(-200%);}
+28%{transform:translateX(-200%);}
+
+30%{transform:translateX(-300%);}
+38%{transform:translateX(-300%);}
+
+40%{transform:translateX(-400%);}
+48%{transform:translateX(-400%);}
+
+50%{transform:translateX(-500%);}
+58%{transform:translateX(-500%);}
+
+60%{transform:translateX(-600%);}
+68%{transform:translateX(-600%);}
+
+70%{transform:translateX(-700%);}
+78%{transform:translateX(-700%);}
+
+80%{transform:translateX(-800%);}
+88%{transform:translateX(-800%);}
+
+90%{transform:translateX(-900%);}
+100%{transform:translateX(-900%);}
+
+}
+
+/* SERVICES */
+
+.services{
+
+padding:10px 18px 120px;
+
+}
+
+.services h2{
+
+font-size:34px;
+font-weight:800;
+
+color:#065f46;
+
+margin-bottom:24px;
+
+}
+
+.grid{
+
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:16px;
+
+}
+
+.box{
+
+background:white;
+
+padding:22px 18px;
+
+border-radius:24px;
+
+font-size:18px;
+font-weight:700;
+
+color:#111827;
+
+box-shadow:0 8px 20px rgba(0,0,0,0.06);
+
+}
+
+/* INFO */
+
+.info{
+
+margin-top:35px;
+
+background:white;
+
+padding:28px;
+
+border-radius:28px;
+
+font-size:17px;
+line-height:1.9;
+
+color:#475569;
+
+box-shadow:0 8px 20px rgba(0,0,0,0.06);
+
+}
+
+/* FACEBOOK */
+
+.facebook{
+
+display:flex;
+justify-content:center;
+
+margin-top:35px;
+
+}
+
+.facebook a{
+
+width:72px;
+height:72px;
+
+border-radius:50%;
+
+background:#1877f2;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.18);
+
+}
+
+.facebook img{
+
+width:34px;
+height:34px;
+
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+
+position:fixed;
+
+right:18px;
+bottom:18px;
+
+z-index:9999;
+
+}
+
+.whatsapp img{
+
+width:80px;
+height:80px;
+
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.title{
+
+font-size:15vw;
+
+}
+
+.subtitle{
+
+font-size:16px;
+
+}
+
+.slides img{
+
+height:230px;
+
+}
+
+.services h2{
+
+font-size:28px;
+
+}
+
+.box{
+
+font-size:16px;
+padding:18px 14px;
+
+}
+
+.grid{
+
+grid-template-columns:1fr 1fr;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="top">
+
+<img class="logo" src="logo.png">
+
+<div>
+
+<div class="title">
+Maison Appart Mada
+</div>
+
+<div class="subtitle">
+Rénovation extérieure moderne sur mesure
+</div>
+
+</div>
+
+</div>
+
+<div class="top-btn">
+
+<a href="contact.html">
+
+📩 Demande de devis
+
+</a>
+
+</div>
+
+</header>
+
+<!-- SLIDER -->
+
+<section class="slider-section">
+
+<div class="slider">
+
+<div class="slides">
+
+<!-- COUR -->
+
+<img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?q=80&w=1600&auto=format&fit=crop">
+
+<!-- CLOTURE -->
+
+<img src="https://images.unsplash.com/photo-1560185007-c5ca9d2c014d?q=80&w=1600&auto=format&fit=crop">
+
+<!-- TOITURE -->
+
+<img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?q=80&w=1600&auto=format&fit=crop">
+
+<!-- VERANDA -->
+
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop">
+
+<!-- JARDIN -->
+
+<img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?q=80&w=1600&auto=format&fit=crop">
+
+<!-- BARBECUE -->
+
+<img src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?q=80&w=1600&auto=format&fit=crop">
+
+<!-- GARAGE -->
+
+<img src="https://images.unsplash.com/photo-1519643381401-22c77e60520e?q=80&w=1600&auto=format&fit=crop">
+
+<!-- PISCINE -->
+
+<img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1600&auto=format&fit=crop">
+
+<!-- TERRAIN SPORT -->
+
+<img src="https://images.unsplash.com/photo-1547347298-4074fc3086f0?q=80&w=1600&auto=format&fit=crop">
+
+<!-- FERME -->
+
+<img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?q=80&w=1600&auto=format&fit=crop">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services">
+
+<h2>
+Travaux extérieurs
+</h2>
+
+<div class="grid">
+
+<div class="box">🧱 Clôture</div>
+
+<div class="box">🏡 Cour</div>
+
+<div class="box">🪨 Sol extérieur</div>
+
+<div class="box">🌿 Jardin</div>
+
+<div class="box">🌴 Espace vert</div>
+
+<div class="box">🏊 Piscine</div>
+
+<div class="box">🌾 Ferme</div>
+
+<div class="box">🏕 Chalet</div>
+
+<div class="box">🎠 Aire de jeux</div>
+
+<div class="box">🚪 Porte extérieure</div>
+
+<div class="box">🪜 Escalier extérieur</div>
+
+<div class="box">☀ Terrasse</div>
+
+<div class="box">🏠 Toiture</div>
+
+<div class="box">🚗 Garage</div>
+
+<div class="box">🅿 Parking</div>
+
+<div class="box">⚽ Terrain de sport</div>
+
+<div class="box">🔥 Barbecue extérieur</div>
+
+<div class="box">🏢 Façade extérieure</div>
+
+</div>
+
+<div class="info">
+
+<b>NB :</b><br><br>
+
+Les photos utilisées sont des illustrations réelles de travaux et aménagements extérieurs.
+Le style peut être moderne, traditionnel, classique ou contemporain suivant vos goûts et votre budget.
+
+</div>
+
+<!-- FACEBOOK -->
+
+<div class="facebook">
+
+<a href="https://web.facebook.com/trano.tany.amidy.ahofa.mada" target="_blank">
+
+<img src="https://cdn-icons-png.flaticon.com/512/733/733547.png">
+
+</a>
+
+</div>
+
+</section>
+
+<!-- WHATSAPP -->
+
+<a class="whatsapp"
+href="https://wa.me/261332943007">
+
+<img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+
+</a>
+
+</body>
+
+</html>

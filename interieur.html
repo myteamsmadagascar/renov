@@ -1,0 +1,1483 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Maison Appart Mada | Rénovation intérieure</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+background:#edf2f7;
+color:#0f172a;
+overflow-x:hidden;
+
+}
+
+/* ================= HEADER ================= */
+
+header{
+
+background:
+linear-gradient(135deg,#021014,#0d5c3b);
+
+padding:14px 18px;
+
+position:sticky;
+top:0;
+z-index:999;
+
+box-shadow:0 4px 18px rgba(0,0,0,0.12);
+
+}
+
+.header-container{
+
+max-width:1600px;
+margin:auto;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+.logo-box{
+
+display:flex;
+align-items:center;
+gap:12px;
+
+}
+
+.logo-box img{
+
+width:72px;
+height:72px;
+
+background:white;
+
+padding:8px;
+
+border-radius:20px;
+
+object-fit:contain;
+
+}
+
+.logo-text h1{
+
+font-size:32px;
+font-weight:800;
+color:white;
+line-height:1.1;
+
+}
+
+.logo-text p{
+
+font-size:14px;
+color:#d1fae5;
+margin-top:4px;
+
+}
+
+nav{
+
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+
+}
+
+nav a{
+
+color:white;
+text-decoration:none;
+
+font-size:15px;
+font-weight:600;
+
+padding:10px 14px;
+
+border-radius:12px;
+
+transition:0.3s;
+
+}
+
+nav a:hover{
+
+background:rgba(255,255,255,0.12);
+
+}
+
+/* ================= HERO ================= */
+
+.hero{
+
+min-height:88vh;
+
+background:
+linear-gradient(rgba(2,6,23,0.65),rgba(2,6,23,0.55)),
+url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=1800&auto=format&fit=crop');
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+align-items:center;
+
+padding:40px 20px;
+
+}
+
+.hero-content{
+
+max-width:1600px;
+margin:auto;
+width:100%;
+
+}
+
+.hero-box{
+
+max-width:760px;
+
+}
+
+.hero-box h2{
+
+font-size:68px;
+font-weight:800;
+line-height:1.08;
+
+color:white;
+
+margin-bottom:22px;
+
+}
+
+.hero-box p{
+
+font-size:20px;
+line-height:1.9;
+
+color:#f8fafc;
+
+margin-bottom:34px;
+
+}
+
+.hero-buttons{
+
+display:flex;
+gap:16px;
+flex-wrap:wrap;
+
+}
+
+.hero-buttons a{
+
+text-decoration:none;
+
+padding:16px 28px;
+
+border-radius:50px;
+
+font-weight:700;
+
+font-size:16px;
+
+transition:0.3s;
+
+}
+
+.btn-green{
+
+background:#22c55e;
+color:white;
+
+}
+
+.btn-green:hover{
+
+transform:translateY(-2px);
+
+}
+
+.btn-white{
+
+background:white;
+color:#0f172a;
+
+}
+
+/* ================= SECTION ================= */
+
+.section{
+
+padding:85px 18px;
+
+}
+
+.container{
+
+max-width:1650px;
+margin:auto;
+
+}
+
+.section-title{
+
+text-align:center;
+margin-bottom:55px;
+
+}
+
+.section-title h2{
+
+font-size:50px;
+font-weight:800;
+
+margin-bottom:14px;
+
+}
+
+.section-title p{
+
+font-size:18px;
+line-height:1.8;
+
+color:#64748b;
+
+max-width:900px;
+
+margin:auto;
+
+}
+
+/* ================= GRID ================= */
+
+.grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+gap:28px;
+
+}
+
+/* ================= CARD ================= */
+
+.card{
+
+background:white;
+
+border-radius:30px;
+
+overflow:hidden;
+
+box-shadow:
+0 10px 30px rgba(0,0,0,0.08);
+
+transition:0.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-6px);
+
+}
+
+.card img{
+
+width:100%;
+height:250px;
+
+object-fit:cover;
+
+display:block;
+
+}
+
+.card-content{
+
+padding:28px;
+
+}
+
+.card-content h3{
+
+font-size:30px;
+margin-bottom:16px;
+
+color:#14532d;
+
+line-height:1.2;
+
+}
+
+.card-content p{
+
+line-height:1.9;
+color:#475569;
+
+margin-bottom:18px;
+
+font-size:15px;
+
+}
+
+.card-content ul{
+
+list-style:none;
+
+}
+
+.card-content li{
+
+margin-bottom:10px;
+font-size:15px;
+line-height:1.7;
+
+}
+
+/* ================= NB ================= */
+
+.nb-box{
+
+background:#fff7ed;
+
+border-left:6px solid #f97316;
+
+padding:28px;
+
+border-radius:20px;
+
+margin-top:60px;
+
+}
+
+.nb-box h3{
+
+font-size:28px;
+margin-bottom:12px;
+
+color:#c2410c;
+
+}
+
+.nb-box p{
+
+line-height:1.9;
+font-size:16px;
+
+color:#7c2d12;
+
+}
+
+/* ================= STYLE ================= */
+
+.style-section{
+
+background:white;
+
+padding:85px 18px;
+
+}
+
+.style-grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:24px;
+
+margin-top:45px;
+
+}
+
+.style-card{
+
+background:#f8fafc;
+
+border-radius:24px;
+
+overflow:hidden;
+
+box-shadow:
+0 8px 24px rgba(0,0,0,0.06);
+
+text-align:center;
+
+padding-bottom:22px;
+
+}
+
+.style-card img{
+
+width:100%;
+height:210px;
+
+object-fit:cover;
+
+}
+
+.style-card h3{
+
+font-size:28px;
+
+margin-top:18px;
+margin-bottom:10px;
+
+color:#14532d;
+
+}
+
+.style-card p{
+
+padding:0 18px;
+
+font-size:15px;
+
+line-height:1.8;
+color:#475569;
+
+}
+
+/* ================= CTA ================= */
+
+.cta{
+
+background:
+linear-gradient(135deg,#052e16,#166534);
+
+padding:85px 18px;
+
+text-align:center;
+
+}
+
+.cta h2{
+
+font-size:52px;
+font-weight:800;
+
+color:white;
+
+margin-bottom:18px;
+
+}
+
+.cta p{
+
+font-size:18px;
+line-height:1.9;
+
+color:#dcfce7;
+
+margin-bottom:32px;
+
+max-width:900px;
+margin-left:auto;
+margin-right:auto;
+
+}
+
+.cta a{
+
+display:inline-block;
+
+background:white;
+
+color:#14532d;
+
+text-decoration:none;
+
+padding:17px 30px;
+
+border-radius:50px;
+
+font-weight:700;
+
+font-size:17px;
+
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+
+background:#020617;
+color:white;
+
+padding:65px 18px;
+
+}
+
+.footer-grid{
+
+max-width:1600px;
+margin:auto;
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:24px;
+
+}
+
+.footer-box{
+
+background:rgba(255,255,255,0.05);
+
+padding:28px;
+
+border-radius:24px;
+
+}
+
+.footer-box h3{
+
+font-size:26px;
+margin-bottom:16px;
+
+}
+
+.footer-box p{
+
+line-height:1.9;
+font-size:15px;
+
+color:#d1d5db;
+
+}
+
+/* ================= FLOAT WHATSAPP ================= */
+
+.whatsapp-float{
+
+position:fixed;
+
+bottom:22px;
+right:18px;
+
+background:#22c55e;
+
+width:68px;
+height:68px;
+
+border-radius:50%;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+font-size:32px;
+
+color:white;
+
+text-decoration:none;
+
+box-shadow:
+0 10px 25px rgba(0,0,0,0.28);
+
+z-index:9999;
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:992px){
+
+.hero-box h2{
+
+font-size:54px;
+
+}
+
+.section-title h2{
+
+font-size:42px;
+
+}
+
+.cta h2{
+
+font-size:42px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+header{
+
+padding:14px;
+
+}
+
+.logo-box{
+
+width:100%;
+
+}
+
+.logo-box img{
+
+width:62px;
+height:62px;
+
+}
+
+.logo-text h1{
+
+font-size:25px;
+
+}
+
+.logo-text p{
+
+font-size:13px;
+
+}
+
+nav{
+
+width:100%;
+justify-content:center;
+
+}
+
+nav a{
+
+font-size:14px;
+padding:9px 12px;
+
+}
+
+.hero{
+
+min-height:auto;
+padding:90px 18px;
+
+}
+
+.hero-box h2{
+
+font-size:38px;
+line-height:1.15;
+
+}
+
+.hero-box p{
+
+font-size:16px;
+
+}
+
+.hero-buttons{
+
+flex-direction:column;
+
+}
+
+.hero-buttons a{
+
+width:100%;
+text-align:center;
+
+font-size:15px;
+
+}
+
+.section{
+
+padding:70px 16px;
+
+}
+
+.section-title h2{
+
+font-size:34px;
+
+}
+
+.section-title p{
+
+font-size:15px;
+
+}
+
+.grid{
+
+grid-template-columns:1fr;
+
+gap:22px;
+
+}
+
+.card img{
+
+height:220px;
+
+}
+
+.card-content{
+
+padding:22px;
+
+}
+
+.card-content h3{
+
+font-size:25px;
+
+}
+
+.card-content p{
+
+font-size:14px;
+
+}
+
+.card-content li{
+
+font-size:14px;
+
+}
+
+.style-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.style-card img{
+
+height:200px;
+
+}
+
+.style-card h3{
+
+font-size:24px;
+
+}
+
+.cta{
+
+padding:70px 16px;
+
+}
+
+.cta h2{
+
+font-size:34px;
+
+}
+
+.cta p{
+
+font-size:15px;
+
+}
+
+.footer-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.whatsapp-float{
+
+width:62px;
+height:62px;
+
+font-size:28px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="header-container">
+
+<div class="logo-box">
+
+<img src="logo.png">
+
+<div class="logo-text">
+
+<h1>
+Maison Appart Mada
+</h1>
+
+<p>
+Rénovation intérieure sur mesure
+</p>
+
+</div>
+
+</div>
+
+<nav>
+
+<a href="index.html">
+Accueil
+</a>
+
+<a href="contact.html">
+Contact
+</a>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="hero-box">
+
+<h2>
+
+Transformons votre intérieur
+
+</h2>
+
+<p>
+
+Cuisine moderne, chambre élégante, salon contemporain, mobilier sur mesure, plafond design, véranda, dressing et revêtements premium adaptés à votre style.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="contact.html" class="btn-green">
+
+📩 Demander un devis
+
+</a>
+
+<a href="https://web.facebook.com/trano.tany.amidy.ahofa.mada" target="_blank" class="btn-white">
+
+📘 Facebook
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>
+Nos réalisations intérieures
+</h2>
+
+<p>
+
+Des espaces modernes, élégants et fonctionnels adaptés à vos envies et à votre budget.
+
+</p>
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?q=80&w=1600&auto=format&fit=crop">
+
+<div class="card-content">
+
+<h3>
+🍽 Cuisine moderne
+</h3>
+
+<p>
+
+Cuisine contemporaine avec mobilier élégant et finition moderne.
+
+</p>
+
+<ul>
+
+<li>✔ Îlot central</li>
+<li>✔ Mélamine & bois</li>
+<li>✔ Éclairage LED</li>
+<li>✔ Rangements optimisés</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1615873968403-89e068629265?q=80&w=1600&auto=format&fit=crop">
+
+<div class="card-content">
+
+<h3>
+🍷 Salle à manger
+</h3>
+
+<p>
+
+Création de salles à manger modernes et conviviales.
+
+</p>
+
+<ul>
+
+<li>✔ Table design</li>
+<li>✔ Luminaire moderne</li>
+<li>✔ Décoration élégante</li>
+<li>✔ Ambiance chaleureuse</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?q=80&w=1600&auto=format&fit=crop">
+
+<div class="card-content">
+
+<h3>
+🛋 Living & salon
+</h3>
+
+<p>
+
+Salon contemporain avec décoration raffinée et ambiance moderne.
+
+</p>
+
+<ul>
+
+<li>✔ Faux plafond</li>
+<li>✔ Revêtement mural</li>
+<li>✔ Éclairage moderne</li>
+<li>✔ Mobilier contemporain</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1616594039964-3f5f2c4c8f1e?q=80&w=1600&auto=format&fit=crop">
+
+<div class="card-content">
+
+<h3>
+🛏 Chambre à coucher
+</h3>
+
+<p>
+
+Aménagement élégant et confortable pour chambres modernes.
+
+</p>
+
+<ul>
+
+<li>✔ Chambre parentale</li>
+<li>✔ Dressing moderne</li>
+<li>✔ Éclairage ambiance</li>
+<li>✔ Décoration raffinée</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?q=80&w=1600&auto=format&fit=crop">
+
+<div class="card-content">
+
+<h3>
+🪟 Fenêtres modernes
+</h3>
+
+<p>
+
+Installation de fenêtres élégantes adaptées aux intérieurs modernes.
+
+</p>
+
+<ul>
+
+<li>✔ Aluminium</li>
+<li>✔ PVC</li>
+<li>✔ Bois</li>
+<li>✔ Double vitrage</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1600566753151-384129cf4e3e?q=80&w=1600&auto=format&fit=crop">
+
+<div class="card-content">
+
+<h3>
+🚪 Portes modernes
+</h3>
+
+<p>
+
+Pose de portes contemporaines élégantes et sécurisées.
+
+</p>
+
+<ul>
+
+<li>✔ Bois massif</li>
+<li>✔ Aluminium</li>
+<li>✔ Métallique</li>
+<li>✔ Design moderne</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=1600&auto=format&fit=crop">
+
+<div class="card-content">
+
+<h3>
+🪜 Escalier moderne
+</h3>
+
+<p>
+
+Création d’escaliers design pour maisons et immeubles modernes.
+
+</p>
+
+<ul>
+
+<li>✔ Bois</li>
+<li>✔ Métal</li>
+<li>✔ Verre</li>
+<li>✔ Style contemporain</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1600&auto=format&fit=crop">
+
+<div class="card-content">
+
+<h3>
+🏡 Véranda & terrasse
+</h3>
+
+<p>
+
+Aménagement de vérandas lumineuses et terrasses modernes.
+
+</p>
+
+<ul>
+
+<li>✔ Véranda vitrée</li>
+<li>✔ Terrasse détente</li>
+<li>✔ Structure moderne</li>
+<li>✔ Espace élégant</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?q=80&w=1600&auto=format&fit=crop">
+
+<div class="card-content">
+
+<h3>
+🏠 Faux plafond
+</h3>
+
+<p>
+
+Création de plafonds modernes avec éclairage intégré.
+
+</p>
+
+<ul>
+
+<li>✔ Placoplâtre</li>
+<li>✔ PVC moderne</li>
+<li>✔ LED intégrées</li>
+<li>✔ Finition design</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1616593969747-4797dc75033e?q=80&w=1600&auto=format&fit=crop">
+
+<div class="card-content">
+
+<h3>
+🪵 Sol & parquet
+</h3>
+
+<p>
+
+Pose de revêtements de sol modernes et élégants.
+
+</p>
+
+<ul>
+
+<li>✔ Parquet</li>
+<li>✔ Carrelage</li>
+<li>✔ Sol PVC</li>
+<li>✔ Béton ciré</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?q=80&w=1600&auto=format&fit=crop">
+
+<div class="card-content">
+
+<h3>
+🎨 Revêtements muraux
+</h3>
+
+<p>
+
+Habillage mural moderne et décoration intérieure premium.
+
+</p>
+
+<ul>
+
+<li>✔ Parement mural</li>
+<li>✔ Papier peint</li>
+<li>✔ Revêtement décoratif</li>
+<li>✔ Peinture moderne</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1611048267451-e6ed903d4a38?q=80&w=1600&auto=format&fit=crop">
+
+<div class="card-content">
+
+<h3>
+👔 Placard & dressing
+</h3>
+
+<p>
+
+Création de dressing et rangements modernes sur mesure.
+
+</p>
+
+<ul>
+
+<li>✔ Dressing moderne</li>
+<li>✔ Placard intégré</li>
+<li>✔ Mélamine & bois</li>
+<li>✔ Optimisation espace</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="nb-box">
+
+<h3>
+ℹ️ NB
+</h3>
+
+<p>
+
+Les images utilisées sont des illustrations d’ambiance et peuvent ne pas correspondre aux descriptions .
+N’hésitez pas à nous envoyer vos inspirations, plans, photos ou demandes spécifiques afin d’obtenir une proposition adaptée à vos goûts et à votre budget.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="style-section">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>
+Choisissez votre style
+</h2>
+
+<p>
+
+Moderne, traditionnel, classique ou contemporain selon vos goûts.
+
+</p>
+
+</div>
+
+<div class="style-grid">
+
+<div class="style-card">
+
+<img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?q=80&w=1600&auto=format&fit=crop">
+
+<h3>
+Moderne
+</h3>
+
+<p>
+
+Design épuré et ambiance actuelle.
+
+</p>
+
+</div>
+
+<div class="style-card">
+
+<img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=1600&auto=format&fit=crop">
+
+<h3>
+Traditionnel
+</h3>
+
+<p>
+
+Style chaleureux et authentique.
+
+</p>
+
+</div>
+
+<div class="style-card">
+
+<img src="https://images.unsplash.com/photo-1616594039964-3f5f2c4c8f1e?q=80&w=1600&auto=format&fit=crop">
+
+<h3>
+Classique
+</h3>
+
+<p>
+
+Élégance intemporelle et raffinée.
+
+</p>
+
+</div>
+
+<div class="style-card">
+
+<img src="https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?q=80&w=1600&auto=format&fit=crop">
+
+<h3>
+Contemporain
+</h3>
+
+<p>
+
+Architecture actuelle et sophistiquée.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>
+Un projet de rénovation intérieure ?
+</h2>
+
+<p>
+
+Demandez votre devis personnalisé pour votre maison, appartement ou immeuble.
+
+</p>
+
+<a href="contact.html">
+
+📩 Demander un devis
+
+</a>
+
+</section>
+
+<footer>
+
+<div class="footer-grid">
+
+<div class="footer-box">
+
+<h3>
+Maison Appart Mada
+</h3>
+
+<p>
+
+Transformation intérieure moderne et rénovation sur mesure partout à Madagascar.
+
+</p>
+
+</div>
+
+<div class="footer-box">
+
+<h3>
+Contact
+</h3>
+
+<p>
+
+📱 WhatsApp : 033 29 430 07<br><br>
+
+📧 renov@myteams-madagascar.space
+
+</p>
+
+</div>
+
+<div class="footer-box">
+
+<h3>
+Facebook
+</h3>
+
+<p>
+
+<a href="https://web.facebook.com/trano.tany.amidy.ahofa.mada" target="_blank" style="color:#86efac;text-decoration:none;font-weight:700;">
+
+📘 Ouvrir notre page Facebook
+
+</a>
+
+</p>
+
+</div>
+
+</div>
+
+</footer>
+
+<a
+href="https://wa.me/261332943007"
+class="whatsapp-float"
+target="_blank"
+>
+
+💬
+
+</a>
+
+</body>
+
+</html>

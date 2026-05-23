@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Merci | Maison Appart Mada</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+
+min-height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+padding:20px;
+
+background:
+linear-gradient(135deg,#0f172a,#14532d,#1e293b);
+
+overflow:hidden;
+
+position:relative;
+
+}
+
+/* =========================
+BACKGROUND
+========================= */
+
+.bg-circle{
+
+position:absolute;
+border-radius:50%;
+background:rgba(255,255,255,0.05);
+
+animation:float 8s ease-in-out infinite;
+
+}
+
+.circle1{
+
+width:350px;
+height:350px;
+
+top:-100px;
+left:-100px;
+
+}
+
+.circle2{
+
+width:250px;
+height:250px;
+
+bottom:-80px;
+right:-80px;
+
+animation-delay:2s;
+
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-20px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+
+/* =========================
+CARD
+========================= */
+
+.card{
+
+position:relative;
+z-index:2;
+
+background:rgba(255,255,255,0.08);
+
+backdrop-filter:blur(12px);
+
+padding:55px 40px;
+
+border-radius:40px;
+
+max-width:720px;
+width:100%;
+
+text-align:center;
+
+border:1px solid rgba(255,255,255,0.1);
+
+box-shadow:
+0 15px 40px rgba(0,0,0,0.35);
+
+}
+
+/* =========================
+LOGO
+========================= */
+
+.logo{
+
+width:110px;
+height:110px;
+
+background:white;
+
+padding:12px;
+
+border-radius:25px;
+
+object-fit:contain;
+
+margin:auto auto 25px auto;
+
+}
+
+/* =========================
+ICON
+========================= */
+
+.check{
+
+width:120px;
+height:120px;
+
+background:#22c55e;
+
+border-radius:50%;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+font-size:58px;
+color:white;
+
+margin:auto auto 30px auto;
+
+box-shadow:
+0 12px 30px rgba(34,197,94,0.4);
+
+}
+
+/* =========================
+TEXT
+========================= */
+
+h1{
+
+font-size:52px;
+font-weight:800;
+color:white;
+
+margin-bottom:18px;
+
+}
+
+.subtitle{
+
+font-size:20px;
+line-height:1.9;
+color:#d1fae5;
+
+margin-bottom:35px;
+
+}
+
+/* =========================
+INFO
+========================= */
+
+.info-box{
+
+background:rgba(255,255,255,0.08);
+
+padding:25px;
+
+border-radius:25px;
+
+line-height:1.9;
+
+color:white;
+
+margin-bottom:30px;
+
+font-size:15px;
+
+}
+
+/* =========================
+BUTTONS
+========================= */
+
+.buttons{
+
+display:flex;
+justify-content:center;
+gap:18px;
+flex-wrap:wrap;
+
+}
+
+.btn{
+
+padding:18px 28px;
+
+border-radius:50px;
+
+text-decoration:none;
+
+font-weight:700;
+
+font-size:16px;
+
+transition:0.3s;
+
+display:inline-flex;
+align-items:center;
+gap:10px;
+
+}
+
+.btn-primary{
+
+background:#22c55e;
+color:white;
+
+}
+
+.btn-primary:hover{
+
+transform:translateY(-4px);
+
+}
+
+.btn-secondary{
+
+background:white;
+color:#0f172a;
+
+}
+
+.btn-secondary:hover{
+
+transform:translateY(-4px);
+
+}
+
+/* =========================
+FOOTER
+========================= */
+
+.footer{
+
+margin-top:35px;
+
+font-size:13px;
+color:#d1d5db;
+line-height:1.8;
+
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+.card{
+
+padding:35px 22px;
+
+}
+
+h1{
+
+font-size:38px;
+
+}
+
+.subtitle{
+
+font-size:17px;
+
+}
+
+.check{
+
+width:95px;
+height:95px;
+
+font-size:48px;
+
+}
+
+.logo{
+
+width:85px;
+height:85px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="bg-circle circle1"></div>
+<div class="bg-circle circle2"></div>
+
+<div class="card">
+
+<img src="logo.png" class="logo">
+
+<div class="check">
+✔
+</div>
+
+<h1>
+Merci !
+</h1>
+
+<p class="subtitle">
+
+Votre demande de devis a bien été envoyée à Maison Appart Mada.
+
+</p>
+
+<div class="info-box">
+
+📄 Retour estimatif sous 24h à 48h.<br><br>
+
+🏗 Devis réel sur visite technique disponible suivant votre projet et votre localisation.<br><br>
+
+📱 Pensez à garder votre téléphone et WhatsApp disponibles pour être recontacté.
+
+</div>
+
+<div class="buttons">
+
+<a 
+href="index.html" 
+class="btn btn-primary"
+>
+
+🏠 Retour accueil
+
+</a>
+
+<a 
+href="https://wa.me/261332943007" 
+target="_blank"
+class="btn btn-secondary"
+>
+
+💬 WhatsApp
+
+</a>
+
+</div>
+
+<div class="footer">
+
+Maison Appart Mada<br>
+
+La rénovation sur mesure<br><br>
+
+📧 renov@myteams-madagascar.space
+
+</div>
+
+</div>
+
+</body>
+
+</html>

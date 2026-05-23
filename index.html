@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Maison Appart Mada</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+background:#edf2f7;
+color:#0f172a;
+
+}
+
+/* HEADER */
+
+header{
+
+background:
+linear-gradient(135deg,#052e16,#065f46,#0f766e);
+
+padding:28px 18px 38px;
+
+color:white;
+
+}
+
+.top{
+
+display:flex;
+align-items:center;
+gap:14px;
+
+}
+
+.logo{
+
+width:82px;
+height:82px;
+
+background:white;
+
+padding:8px;
+
+border-radius:22px;
+
+object-fit:contain;
+
+}
+
+.title{
+
+font-size:40px;
+font-weight:800;
+line-height:1.05;
+
+}
+
+.subtitle{
+
+margin-top:10px;
+
+font-size:16px;
+line-height:1.7;
+
+opacity:.96;
+
+}
+
+/* MENU */
+
+.menu{
+
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:14px;
+
+margin-top:28px;
+
+}
+
+.menu a{
+
+background:rgba(255,255,255,0.12);
+
+padding:16px 14px;
+
+border-radius:22px;
+
+text-decoration:none;
+
+color:white;
+
+font-size:17px;
+font-weight:700;
+
+text-align:center;
+
+border:1px solid rgba(255,255,255,0.14);
+
+}
+
+/* CONTENT */
+
+.content{
+
+padding:20px 18px 120px;
+
+}
+
+/* SECTION */
+
+.section{
+
+background:white;
+
+padding:24px;
+
+border-radius:34px;
+
+margin-bottom:28px;
+
+box-shadow:0 8px 22px rgba(0,0,0,0.05);
+
+}
+
+.section h2{
+
+font-size:34px;
+font-weight:800;
+
+line-height:1.2;
+
+color:#065f46;
+
+margin-bottom:18px;
+
+}
+
+.section p{
+
+font-size:17px;
+line-height:1.9;
+
+color:#475569;
+
+margin-bottom:24px;
+
+}
+
+/* GRID */
+
+.real-grid{
+
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:16px;
+
+}
+
+/* CARD */
+
+.real-card{
+
+background:#f8fafc;
+
+border-radius:28px;
+
+overflow:hidden;
+
+box-shadow:0 5px 18px rgba(0,0,0,0.05);
+
+}
+
+.real-card img{
+
+width:100%;
+height:165px;
+
+object-fit:cover;
+
+display:block;
+
+background:#e2e8f0;
+
+}
+
+.real-card div{
+
+padding:15px 14px;
+
+font-size:16px;
+font-weight:700;
+
+line-height:1.5;
+
+color:#0f172a;
+
+}
+
+/* BUTTONS */
+
+.buttons{
+
+display:flex;
+flex-direction:column;
+gap:16px;
+
+margin-top:28px;
+
+}
+
+.btn{
+
+display:block;
+
+text-decoration:none;
+
+text-align:center;
+
+padding:18px;
+
+border-radius:22px;
+
+font-size:18px;
+font-weight:700;
+
+}
+
+.btn-green{
+
+background:#16a34a;
+color:white;
+
+}
+
+.btn-blue{
+
+background:#1877f2;
+color:white;
+
+}
+
+/* NOTE */
+
+.note{
+
+margin-top:24px;
+
+background:#f1f5f9;
+
+padding:18px;
+
+border-radius:22px;
+
+font-size:15px;
+line-height:1.8;
+
+color:#475569;
+
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+
+position:fixed;
+
+right:18px;
+bottom:18px;
+
+width:76px;
+height:76px;
+
+border-radius:50%;
+
+background:white;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+box-shadow:0 8px 20px rgba(0,0,0,0.18);
+
+z-index:9999;
+
+}
+
+.whatsapp svg{
+
+width:42px;
+height:42px;
+
+fill:#25D366;
+
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.title{
+
+font-size:13vw;
+
+}
+
+.subtitle{
+
+font-size:15px;
+
+}
+
+.menu{
+
+grid-template-columns:1fr;
+
+}
+
+.menu a{
+
+font-size:16px;
+
+}
+
+.section{
+
+padding:22px;
+
+}
+
+.section h2{
+
+font-size:28px;
+
+}
+
+.section p{
+
+font-size:15px;
+
+}
+
+.real-grid{
+
+grid-template-columns:1fr 1fr;
+
+gap:14px;
+
+}
+
+.real-card img{
+
+height:118px;
+
+}
+
+.real-card div{
+
+font-size:15px;
+
+padding:13px 12px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="top">
+
+<img class="logo" src="logo.png">
+
+<div>
+
+<div class="title">
+Maison Appart Mada
+</div>
+
+<div class="subtitle">
+Construction, rénovation et aménagement intérieur & extérieur
+</div>
+
+</div>
+
+</div>
+
+<!-- MENU -->
+
+<div class="menu">
+
+<a href="interieur.html">
+🏠 Intérieur
+</a>
+
+<a href="exterieur.html">
+🌴 Extérieur
+</a>
+
+<a href="contact.html">
+📞 Nous consulter
+</a>
+
+<a href="devis.html">
+📩 Demander un devis
+</a>
+
+</div>
+
+</header>
+
+<!-- CONTENT -->
+
+<section class="content">
+
+<!-- INTERIEUR -->
+
+<div class="section">
+
+<h2>
+🏠 Réalisations intérieures
+</h2>
+
+<p>
+
+Cuisine, living salon, chambre moderne, salle de bain, dressing et escalier intérieur sur mesure.
+
+</p>
+
+<div class="real-grid">
+
+<!-- CUISINE -->
+
+<div class="real-card">
+
+<img src="https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?q=80&w=1200&auto=format&fit=crop">
+
+<div>
+🍽 Cuisine moderne
+</div>
+
+</div>
+
+<!-- SALON -->
+
+<div class="real-card">
+
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200&auto=format&fit=crop">
+
+<div>
+🛋 Living salon
+</div>
+
+</div>
+
+<!-- CHAMBRE -->
+
+<div class="real-card">
+
+<img src="https://images.unsplash.com/photo-1616594039964-3d4e5b9c8f0b?q=80&w=1200&auto=format&fit=crop">
+
+<div>
+🛏 Chambre moderne
+</div>
+
+</div>
+
+<!-- SALLE DE BAIN -->
+
+<div class="real-card">
+
+<img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?q=80&w=1200&auto=format&fit=crop">
+
+<div>
+🚿 Salle de bain
+</div>
+
+</div>
+
+<!-- ESCALIER -->
+
+<div class="real-card">
+
+<img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=1200&auto=format&fit=crop">
+
+<div>
+🪜 Escalier intérieur
+</div>
+
+</div>
+
+<!-- DRESSING -->
+
+<div class="real-card">
+
+<img src="https://images.unsplash.com/photo-1616046229478-9901c5536a45?q=80&w=1200&auto=format&fit=crop">
+
+<div>
+🪞 Dressing & rangement
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- EXTERIEUR -->
+
+<div class="section">
+
+<h2>
+🌴 Réalisations extérieures
+</h2>
+
+<p>
+
+Jardin, cour, terrasse, garage, toiture, piscine et aménagement extérieur moderne.
+
+</p>
+
+<div class="real-grid">
+
+<!-- JARDIN -->
+
+<div class="real-card">
+
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop">
+
+<div>
+🌿 Jardin & espace vert
+</div>
+
+</div>
+
+<!-- COUR -->
+
+<div class="real-card">
+
+<img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=1200&auto=format&fit=crop">
+
+<div>
+🏡 Cour & dallage
+</div>
+
+</div>
+
+<!-- PISCINE -->
+
+<div class="real-card">
+
+<img src="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?q=80&w=1200&auto=format&fit=crop">
+
+<div>
+🏊 Piscine moderne
+</div>
+
+</div>
+
+<!-- GARAGE -->
+
+<div class="real-card">
+
+<img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?q=80&w=1200&auto=format&fit=crop">
+
+<div>
+🚗 Garage & parking
+</div>
+
+</div>
+
+<!-- TOITURE -->
+
+<div class="real-card">
+
+<img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?q=80&w=1200&auto=format&fit=crop">
+
+<div>
+🏠 Toiture & façade
+</div>
+
+</div>
+
+<!-- TERRASSE -->
+
+<div class="real-card">
+
+<img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?q=80&w=1200&auto=format&fit=crop">
+
+<div>
+☀ Terrasse extérieure
+</div>
+
+</div>
+
+</div>
+
+<div class="note">
+
+NB : Les images sont des illustrations peuvent ne pas correspondre .
+
+Envoyez-nous vos inspirations, dimensions et besoins pour une proposition adaptée à votre projet.
+
+</div>
+
+<div class="buttons">
+
+<a class="btn btn-green"
+href="devis.html">
+
+📩 Demander un devis
+
+</a>
+
+<a class="btn btn-blue"
+href="https://web.facebook.com/trano.tany.amidy.ahofa.mada"
+target="_blank">
+
+📘 Voir Facebook
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- WHATSAPP -->
+
+<a class="whatsapp"
+href="https://wa.me/261332943007"
+target="_blank">
+
+<svg viewBox="0 0 32 32">
+
+<path d="M19.11 17.2c-.29-.15-1.72-.85-1.98-.95-.27-.1-.46-.15-.66.15-.19.29-.76.95-.93 1.14-.17.2-.34.22-.63.08-.29-.15-1.21-.45-2.3-1.45-.85-.76-1.42-1.7-1.59-1.99-.17-.29-.02-.44.13-.58.13-.13.29-.34.44-.51.15-.17.2-.29.29-.49.1-.2.05-.37-.02-.51-.08-.15-.66-1.59-.9-2.18-.24-.57-.49-.49-.66-.5h-.56c-.2 0-.51.08-.78.37-.27.29-1.02 1-.99 2.43.02 1.43 1.04 2.82 1.18 3.01.15.2 2.05 3.13 5.07 4.27.72.31 1.28.49 1.72.63.72.22 1.37.19 1.89.12.58-.08 1.72-.71 1.96-1.4.24-.68.24-1.26.17-1.39-.07-.12-.27-.19-.56-.34zM16.03 3C8.84 3 3 8.84 3 16c0 2.53.74 4.99 2.13 7.08L3 29l6.11-2.06A12.93 12.93 0 0 0 16.03 29C23.19 29 29 23.16 29 16S23.19 3 16.03 3zm0 23.7c-2.16 0-4.27-.58-6.11-1.69l-.44-.27-3.63 1.22 1.19-3.54-.29-.46a10.63 10.63 0 0 1-1.64-5.66c0-5.88 4.79-10.67 10.69-10.67 2.85 0 5.52 1.11 7.54 3.12A10.58 10.58 0 0 1 26.7 16c0 5.89-4.79 10.7-10.67 10.7z"/>
+
+</svg>
+
+</a>
+
+</body>
+
+</html>

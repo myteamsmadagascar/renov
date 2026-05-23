@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Maison Appart Mada | Demande de devis</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+background:#f1f5f9;
+color:#0f172a;
+
+}
+
+/* =========================
+HEADER
+========================= */
+
+.top-header{
+
+background:
+linear-gradient(135deg,#0f172a,#14532d);
+
+padding:40px 20px;
+
+}
+
+.header-content{
+
+max-width:1300px;
+margin:auto;
+
+display:flex;
+align-items:center;
+gap:20px;
+
+}
+
+.header-content img{
+
+width:95px;
+height:95px;
+
+background:white;
+padding:10px;
+
+border-radius:20px;
+
+object-fit:contain;
+
+}
+
+.header-text h1{
+
+font-size:48px;
+font-weight:800;
+color:white;
+
+}
+
+.header-text p{
+
+font-size:18px;
+color:#d1fae5;
+margin-top:10px;
+
+}
+
+/* =========================
+SECTION
+========================= */
+
+.section{
+
+padding:60px 20px;
+
+}
+
+.container{
+
+max-width:1300px;
+margin:auto;
+
+}
+
+/* =========================
+FORMULAIRE
+========================= */
+
+.form-box{
+
+background:white;
+
+padding:45px;
+
+border-radius:35px;
+
+box-shadow:
+0 10px 35px rgba(0,0,0,0.08);
+
+}
+
+.title-form{
+
+font-size:48px;
+font-weight:800;
+margin-bottom:15px;
+color:#0f172a;
+
+}
+
+.subtitle-form{
+
+font-size:17px;
+line-height:1.8;
+margin-bottom:35px;
+color:#475569;
+
+}
+
+.grid{
+
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(260px,1fr));
+
+gap:20px;
+
+}
+
+label{
+
+display:block;
+font-size:14px;
+font-weight:700;
+margin-bottom:8px;
+
+}
+
+.required{
+
+color:red;
+
+}
+
+input,
+select,
+textarea{
+
+width:100%;
+padding:16px;
+
+border-radius:18px;
+
+border:1px solid #cbd5e1;
+
+font-family:'Poppins',sans-serif;
+font-size:15px;
+
+margin-bottom:20px;
+
+}
+
+textarea{
+
+min-height:180px;
+resize:vertical;
+
+}
+
+/* =========================
+UPLOADS
+========================= */
+
+.upload-card{
+
+background:#f8fafc;
+
+padding:25px;
+
+border-radius:25px;
+
+margin-bottom:20px;
+
+border:1px solid #e2e8f0;
+
+}
+
+.upload-card h3{
+
+font-size:24px;
+margin-bottom:10px;
+color:#14532d;
+
+}
+
+.upload-card p{
+
+font-size:13px;
+color:#64748b;
+margin-bottom:12px;
+
+}
+
+/* =========================
+BUTTON
+========================= */
+
+.submit-btn{
+
+width:100%;
+
+padding:22px;
+
+border:none;
+
+border-radius:25px;
+
+background:#16a34a;
+
+color:white;
+
+font-size:20px;
+font-weight:800;
+
+cursor:pointer;
+
+margin-top:20px;
+
+transition:0.3s;
+
+}
+
+.submit-btn:hover{
+
+transform:translateY(-3px);
+
+}
+
+/* =========================
+INFO
+========================= */
+
+.info-box{
+
+margin-top:35px;
+
+background:#ecfccb;
+
+padding:25px;
+
+border-radius:25px;
+
+line-height:1.9;
+
+font-size:15px;
+
+color:#365314;
+
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+.form-box{
+
+padding:25px;
+
+}
+
+.title-form{
+
+font-size:34px;
+
+}
+
+.header-text h1{
+
+font-size:34px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- =========================
+HEADER
+========================= -->
+
+<div class="top-header">
+
+<div class="header-content">
+
+<img src="logo.png">
+
+<div class="header-text">
+
+<h1>
+Maison Appart Mada
+</h1>
+
+<p>
+La rénovation sur mesure
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- =========================
+FORMULAIRE
+========================= -->
+
+<section class="section">
+
+<div class="container">
+
+<form 
+action="https://formsubmit.co/myteamsmadagascar@gmail.com" 
+method="POST"
+enctype="multipart/form-data"
+>
+
+<input type="hidden" name="_captcha" value="false">
+
+<input type="hidden" name="_next" value="merci.html">
+
+<input type="hidden" name="_subject" value="Nouvelle demande devis Maison Appart Mada">
+
+<div class="form-box">
+
+<h1 class="title-form">
+📄 Demande de devis estimatif
+</h1>
+
+<p class="subtitle-form">
+
+Retour estimatif sous 24h à 48h.<br><br>
+
+Devis réel sur visite technique (payant suivant localisation et projet).
+
+</p>
+
+<!-- =========================
+CLIENT
+========================= -->
+
+<div class="grid">
+
+<div>
+
+<label>
+Nom et prénom <span class="required">*</span>
+</label>
+
+<input 
+type="text"
+name="Nom et prénom"
+required
+>
+
+</div>
+
+<div>
+
+<label>
+Téléphone / WhatsApp <span class="required">*</span>
+</label>
+
+<input 
+type="text"
+name="Téléphone WhatsApp"
+required
+>
+
+</div>
+
+<div>
+
+<label>
+Adresse mail <span class="required">*</span>
+</label>
+
+<input 
+type="email"
+name="Adresse mail"
+required
+>
+
+</div>
+
+<div>
+
+<label>
+Vous êtes <span class="required">*</span>
+</label>
+
+<select 
+name="Statut"
+required
+>
+
+<option value="">
+Sélectionner
+</option>
+
+<option>
+Propriétaire
+</option>
+
+<option>
+Décideur
+</option>
+
+<option>
+Représentant
+</option>
+
+<option>
+Entreprise
+</option>
+
+</select>
+
+</div>
+
+</div>
+
+<!-- =========================
+LOCALISATION
+========================= -->
+
+<div class="grid">
+
+<div>
+
+<label>
+Localisation de la maison
+</label>
+
+<input 
+type="text"
+name="Localisation maison"
+>
+
+</div>
+
+<div>
+
+<label>
+Âge de la maison / bâtiment
+</label>
+
+<input 
+type="text"
+name="Âge bâtiment"
+>
+
+</div>
+
+<div>
+
+<label>
+Type de bâtiment
+</label>
+
+<select name="Type bâtiment">
+
+<option>Maison individuelle</option>
+<option>Appartement</option>
+<option>Immeuble</option>
+<option>Bureau professionnel</option>
+<option>Entrepôt</option>
+<option>Commerce</option>
+<option>Restaurant</option>
+<option>Hôtel</option>
+
+</select>
+
+</div>
+
+<div>
+
+<label>
+Mur actuel
+</label>
+
+<select name="Mur actuel">
+
+<option>Brique</option>
+<option>Parpaing</option>
+<option>Béton</option>
+<option>Bois</option>
+<option>Autres</option>
+
+</select>
+
+</div>
+
+</div>
+
+<!-- =========================
+TRAVAUX
+========================= -->
+
+<div class="grid">
+
+<div>
+
+<label>
+Travaux demandés
+</label>
+
+<select name="Travaux">
+
+<option>Rénovation intérieure</option>
+<option>Rénovation extérieure</option>
+<option>Extension bâtiment</option>
+<option>Gros œuvre</option>
+<option>Toiture</option>
+<option>Cuisine</option>
+<option>Salle de bain</option>
+<option>Douche italienne</option>
+<option>Installation électrique</option>
+<option>Installation cuve</option>
+<option>Plomberie</option>
+<option>Aménagement extérieur</option>
+<option>Cour</option>
+<option>Clôture</option>
+<option>Pergola</option>
+<option>Véranda</option>
+
+</select>
+
+</div>
+
+<div>
+
+<label>
+Surface estimée (m²)
+</label>
+
+<input 
+type="number"
+name="Surface estimée"
+>
+
+</div>
+
+<div>
+
+<label>
+Date prévue démarrage travaux
+</label>
+
+<input 
+type="date"
+name="Date démarrage"
+>
+
+</div>
+
+<div>
+
+<label>
+Date souhaitée pour visite technique réelle
+</label>
+
+<input 
+type="date"
+name="Date visite technique"
+>
+
+</div>
+
+</div>
+
+<!-- =========================
+PAIEMENT
+========================= -->
+
+<div class="grid">
+
+<div>
+
+<label>
+Mode de paiement préféré
+</label>
+
+<select name="Paiement préféré">
+
+<option>Money Mobile</option>
+<option>Virement bancaire</option>
+<option>Par carte</option>
+
+</select>
+
+</div>
+
+</div>
+
+<!-- =========================
+DESCRIPTION
+========================= -->
+
+<label>
+Descriptif détaillé du projet <span class="required">*</span>
+</label>
+
+<textarea 
+name="Descriptif projet"
+placeholder="Décrivez votre projet en détail..."
+required
+></textarea>
+
+<!-- =========================
+PHOTOS
+========================= -->
+
+<div class="upload-card">
+
+<h3>
+📷 Photo 1
+</h3>
+
+<input 
+type="file" 
+name="Photo 1"
+accept="image/*"
+>
+
+</div>
+
+<div class="upload-card">
+
+<h3>
+📷 Photo 2
+</h3>
+
+<input 
+type="file" 
+name="Photo 2"
+accept="image/*"
+>
+
+</div>
+
+<div class="upload-card">
+
+<h3>
+📷 Photo 3
+</h3>
+
+<input 
+type="file" 
+name="Photo 3"
+accept="image/*"
+>
+
+</div>
+
+<div class="upload-card">
+
+<h3>
+📷 Photo 4
+</h3>
+
+<input 
+type="file" 
+name="Photo 4"
+accept="image/*"
+>
+
+</div>
+
+<div class="upload-card">
+
+<h3>
+📷 Photo 5
+</h3>
+
+<input 
+type="file" 
+name="Photo 5"
+accept="image/*"
+>
+
+</div>
+
+<!-- =========================
+VIDEOS
+========================= -->
+
+<div class="upload-card">
+
+<h3>
+🎥 Vidéo 1
+</h3>
+
+<p>
+50Mo maximum
+</p>
+
+<input 
+type="file" 
+name="Vidéo 1"
+accept="video/*"
+>
+
+</div>
+
+<div class="upload-card">
+
+<h3>
+🎥 Vidéo 2
+</h3>
+
+<p>
+50Mo maximum
+</p>
+
+<input 
+type="file" 
+name="Vidéo 2"
+accept="video/*"
+>
+
+</div>
+
+<!-- =========================
+AUDIO
+========================= -->
+
+<div class="upload-card">
+
+<h3>
+🎤 Audio explicatif du projet
+</h3>
+
+<input 
+type="file" 
+name="Audio explicatif"
+accept="audio/*"
+>
+
+</div>
+
+<!-- =========================
+BOUTON
+========================= -->
+
+<button class="submit-btn" type="submit">
+
+📩 Envoyer ma demande de devis
+
+</button>
+
+<!-- =========================
+INFOS
+========================= -->
+
+<div class="info-box">
+
+📄 Retour estimatif sous 24h à 48h.<br><br>
+
+🏗 Devis réel sur visite technique (payant suivant localisation et projet).<br><br>
+
+⚠ Déplacement, hébergement et indemnités repas non inclus automatiquement.
+
+</div>
+
+</div>
+
+</form>
+
+</div>
+
+</section>
+
+</body>
+
+</html>
